@@ -91,6 +91,6 @@
     "@shgysk8zer0/importmap": "^1.4.60",
     "@shgysk8zer0/rollup-import": "^2.0.2",
     "eslint": "^10.0.0",
-    "rollup": "^4.40.1"
+    "rollup": "^5.1.0"
   }
 }
